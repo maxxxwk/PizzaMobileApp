@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Pizza Mobile App</string>
+    <string name="unknown_error_message">Something went wrong…</string>
+    <string name="reload">Reload</string>
+    <string name="pizzas">Pizzas</string>
+    <string name="price">$%.2f</string>
+    <string name="add">Add</string>
+</resources>
