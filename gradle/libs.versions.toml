@@ -1,16 +1,16 @@
 [versions]
 agp = "9.2.1"
-kotlin = "2.3.21"
+kotlin = "2.4.0"
 ksp = "2.3.6"
 
 coreKtx = "1.19.0"
 lifecycleRuntimeKtx = "2.11.0"
 activityCompose = "1.13.0"
-hilt = "2.59.2"
+hilt = "2.60"
 nav3Core = "1.1.3"
 retrofitBom = "3.0.0"
 okhttpBom = "5.4.0"
-coil = "3.4.0"
+coil = "3.5.0"
 room = "2.8.4"
 composeBom = "2026.06.00"
 
